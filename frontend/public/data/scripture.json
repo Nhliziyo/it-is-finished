@@ -1,0 +1,402 @@
+[
+  {
+    "reference": "Psalm 23:1-2",
+    "book": "Psalms",
+    "chapter": 23,
+    "verse": "1-2",
+    "text": "The Lord is my shepherd; I shall not want. He makes me lie down in green pastures. He leads me beside still waters.",
+    "category": "Comfort"
+  },
+  {
+    "reference": "Isaiah 41:10",
+    "book": "Isaiah",
+    "chapter": 41,
+    "verse": "10",
+    "text": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
+    "category": "Encouragement"
+  },
+  {
+    "reference": "Hebrews 11:1",
+    "book": "Hebrews",
+    "chapter": 11,
+    "verse": "1",
+    "text": "Now faith is the assurance of things hoped for, the conviction of things not seen.",
+    "category": "Faith"
+  },
+  {
+    "reference": "Romans 15:13",
+    "book": "Romans",
+    "chapter": 15,
+    "verse": "13",
+    "text": "May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope.",
+    "category": "Hope"
+  },
+  {
+    "reference": "1 Corinthians 13:4-5",
+    "book": "1 Corinthians",
+    "chapter": 13,
+    "verse": "4-5",
+    "text": "Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It does not insist on its own way; it is not irritable or resentful.",
+    "category": "Love"
+  },
+  {
+    "reference": "Philippians 4:7",
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": "7",
+    "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
+    "category": "Peace"
+  },
+  {
+    "reference": "Isaiah 40:31",
+    "book": "Isaiah",
+    "chapter": 40,
+    "verse": "31",
+    "text": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
+    "category": "Strength"
+  },
+  {
+    "reference": "Proverbs 3:5-6",
+    "book": "Proverbs",
+    "chapter": 3,
+    "verse": "5-6",
+    "text": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
+    "category": "Wisdom"
+  },
+  {
+    "reference": "Psalm 32:8",
+    "book": "Psalms",
+    "chapter": 32,
+    "verse": "8",
+    "text": "I will instruct you and teach you in the way you should go; I will counsel you with my eye upon you.",
+    "category": "Guidance"
+  },
+  {
+    "reference": "Psalm 16:11",
+    "book": "Psalms",
+    "chapter": 16,
+    "verse": "11",
+    "text": "You make known to me the path of life; in your presence there is fullness of joy; at your right hand are pleasures forevermore.",
+    "category": "Joy"
+  },
+  {
+    "reference": "Matthew 11:28",
+    "book": "Matthew",
+    "chapter": 11,
+    "verse": "28",
+    "text": "Come to me, all who labor and are heavy laden, and I will give you rest.",
+    "category": "Comfort"
+  },
+  {
+    "reference": "Joshua 1:9",
+    "book": "Joshua",
+    "chapter": 1,
+    "verse": "9",
+    "text": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
+    "category": "Encouragement"
+  },
+  {
+    "reference": "Ephesians 2:8",
+    "book": "Ephesians",
+    "chapter": 2,
+    "verse": "8",
+    "text": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God.",
+    "category": "Faith"
+  },
+  {
+    "reference": "Jeremiah 29:11",
+    "book": "Jeremiah",
+    "chapter": 29,
+    "verse": "11",
+    "text": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
+    "category": "Hope"
+  },
+  {
+    "reference": "John 13:34",
+    "book": "John",
+    "chapter": 13,
+    "verse": "34",
+    "text": "A new commandment I give to you, that you love one another: just as I have loved you, you also are to love one another.",
+    "category": "Love"
+  },
+  {
+    "reference": "John 14:27",
+    "book": "John",
+    "chapter": 14,
+    "verse": "27",
+    "text": "Peace I leave with you; my peace I give to you. Not as the world gives do I give to you. Let not your hearts be troubled, neither let them be afraid.",
+    "category": "Peace"
+  },
+  {
+    "reference": "Psalm 18:2",
+    "book": "Psalms",
+    "chapter": 18,
+    "verse": "2",
+    "text": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
+    "category": "Strength"
+  },
+  {
+    "reference": "James 1:5",
+    "book": "James",
+    "chapter": 1,
+    "verse": "5",
+    "text": "If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him.",
+    "category": "Wisdom"
+  },
+  {
+    "reference": "Proverbs 16:9",
+    "book": "Proverbs",
+    "chapter": 16,
+    "verse": "9",
+    "text": "The heart of man plans his way, but the Lord establishes his steps.",
+    "category": "Guidance"
+  },
+  {
+    "reference": "Nehemiah 8:10",
+    "book": "Nehemiah",
+    "chapter": 8,
+    "verse": "10",
+    "text": "The joy of the Lord is your strength.",
+    "category": "Joy"
+  },
+  {
+    "reference": "2 Corinthians 1:3-4",
+    "book": "2 Corinthians",
+    "chapter": 1,
+    "verse": "3-4",
+    "text": "Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort, who comforts us in all our affliction.",
+    "category": "Comfort"
+  },
+  {
+    "reference": "Deuteronomy 31:6",
+    "book": "Deuteronomy",
+    "chapter": 31,
+    "verse": "6",
+    "text": "Be strong and courageous. Do not fear or be in dread of them, for it is the Lord your God who goes with you. He will not leave you or forsake you.",
+    "category": "Encouragement"
+  },
+  {
+    "reference": "Mark 9:23",
+    "book": "Mark",
+    "chapter": 9,
+    "verse": "23",
+    "text": "And Jesus said to him, \"If you can! All things are possible for one who believes.\"",
+    "category": "Faith"
+  },
+  {
+    "reference": "Lamentations 3:22-23",
+    "book": "Lamentations",
+    "chapter": 3,
+    "verse": "22-23",
+    "text": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
+    "category": "Hope"
+  },
+  {
+    "reference": "1 John 4:19",
+    "book": "1 John",
+    "chapter": 4,
+    "verse": "19",
+    "text": "We love because he first loved us.",
+    "category": "Love"
+  },
+  {
+    "reference": "Colossians 3:15",
+    "book": "Colossians",
+    "chapter": 3,
+    "verse": "15",
+    "text": "And let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful.",
+    "category": "Peace"
+  },
+  {
+    "reference": "Philippians 4:13",
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": "13",
+    "text": "I can do all things through him who strengthens me.",
+    "category": "Strength"
+  },
+  {
+    "reference": "Proverbs 2:6",
+    "book": "Proverbs",
+    "chapter": 2,
+    "verse": "6",
+    "text": "For the Lord gives wisdom; from his mouth come knowledge and understanding.",
+    "category": "Wisdom"
+  },
+  {
+    "reference": "Psalm 119:105",
+    "book": "Psalms",
+    "chapter": 119,
+    "verse": "105",
+    "text": "Your word is a lamp to my feet and a light to my path.",
+    "category": "Guidance"
+  },
+  {
+    "reference": "Galatians 5:22",
+    "book": "Galatians",
+    "chapter": 5,
+    "verse": "22",
+    "text": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness.",
+    "category": "Joy"
+  },
+  {
+    "reference": "Psalm 34:18",
+    "book": "Psalms",
+    "chapter": 34,
+    "verse": "18",
+    "text": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
+    "category": "Comfort"
+  },
+  {
+    "reference": "Isaiah 43:2",
+    "book": "Isaiah",
+    "chapter": 43,
+    "verse": "2",
+    "text": "When you pass through the waters, I will be with you; and through the rivers, they shall not overwhelm you; when you walk through fire you shall not be burned, and the flame shall not consume you.",
+    "category": "Encouragement"
+  },
+  {
+    "reference": "Romans 10:17",
+    "book": "Romans",
+    "chapter": 10,
+    "verse": "17",
+    "text": "So faith comes from hearing, and hearing through the word of Christ.",
+    "category": "Faith"
+  },
+  {
+    "reference": "Psalm 39:7",
+    "book": "Psalms",
+    "chapter": 39,
+    "verse": "7",
+    "text": "And now, O Lord, for what do I wait? My hope is in you.",
+    "category": "Hope"
+  },
+  {
+    "reference": "1 Peter 4:8",
+    "book": "1 Peter",
+    "chapter": 4,
+    "verse": "8",
+    "text": "Above all, keep loving one another earnestly, since love covers a multitude of sins.",
+    "category": "Love"
+  },
+  {
+    "reference": "Romans 5:1",
+    "book": "Romans",
+    "chapter": 5,
+    "verse": "1",
+    "text": "Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ.",
+    "category": "Peace"
+  },
+  {
+    "reference": "Ephesians 6:10",
+    "book": "Ephesians",
+    "chapter": 6,
+    "verse": "10",
+    "text": "Finally, be strong in the Lord and in the strength of his might.",
+    "category": "Strength"
+  },
+  {
+    "reference": "Proverbs 4:7",
+    "book": "Proverbs",
+    "chapter": 4,
+    "verse": "7",
+    "text": "The beginning of wisdom is this: Get wisdom, and whatever you get, get insight.",
+    "category": "Wisdom"
+  },
+  {
+    "reference": "Proverbs 3:6",
+    "book": "Proverbs",
+    "chapter": 3,
+    "verse": "6",
+    "text": "In all your ways acknowledge him, and he will make straight your paths.",
+    "category": "Guidance"
+  },
+  {
+    "reference": "John 15:11",
+    "book": "John",
+    "chapter": 15,
+    "verse": "11",
+    "text": "These things I have spoken to you, that my joy may be in you, and that your joy may be full.",
+    "category": "Joy"
+  },
+  {
+    "reference": "Psalm 147:3",
+    "book": "Psalms",
+    "chapter": 147,
+    "verse": "3",
+    "text": "He heals the brokenhearted and binds up their wounds.",
+    "category": "Comfort"
+  },
+  {
+    "reference": "1 Thessalonians 5:11",
+    "book": "1 Thessalonians",
+    "chapter": 5,
+    "verse": "11",
+    "text": "Therefore encourage one another and build one another up, just as you are doing.",
+    "category": "Encouragement"
+  },
+  {
+    "reference": "Matthew 17:20",
+    "book": "Matthew",
+    "chapter": 17,
+    "verse": "20",
+    "text": "For truly, I say to you, if you have faith like a grain of mustard seed, you will say to this mountain, ‘Move from here to there,’ and it will move, and nothing will be impossible for you.",
+    "category": "Faith"
+  },
+  {
+    "reference": "Psalm 71:14",
+    "book": "Psalms",
+    "chapter": 71,
+    "verse": "14",
+    "text": "But I will hope continually and will praise you yet more and more.",
+    "category": "Hope"
+  },
+  {
+    "reference": "1 John 3:18",
+    "book": "1 John",
+    "chapter": 3,
+    "verse": "18",
+    "text": "Little children, let us not love in word or talk but in deed and in truth.",
+    "category": "Love"
+  },
+  {
+    "reference": "Numbers 6:24-26",
+    "book": "Numbers",
+    "chapter": 6,
+    "verse": "24-26",
+    "text": "The Lord bless you and keep you; the Lord make his face to shine upon you and be gracious to you; the Lord lift up his countenance upon you and give you peace.",
+    "category": "Peace"
+  },
+  {
+    "reference": "2 Samuel 22:33",
+    "book": "2 Samuel",
+    "chapter": 22,
+    "verse": "33",
+    "text": "This God is my strong refuge and has made my way blameless.",
+    "category": "Strength"
+  },
+  {
+    "reference": "Proverbs 19:20",
+    "book": "Proverbs",
+    "chapter": 19,
+    "verse": "20",
+    "text": "Listen to advice and accept instruction, that you may gain wisdom in the future.",
+    "category": "Wisdom"
+  },
+  {
+    "reference": "Psalm 25:4-5",
+    "book": "Psalms",
+    "chapter": 25,
+    "verse": "4-5",
+    "text": "Make me to know your ways, O Lord; teach me your paths. Lead me in your truth and teach me, for you are the God of my salvation; for you I wait all the day long.",
+    "category": "Guidance"
+  },
+  {
+    "reference": "Romans 15:13",
+    "book": "Romans",
+    "chapter": 15,
+    "verse": "13",
+    "text": "May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope.",
+    "category": "Joy"
+  }
+]

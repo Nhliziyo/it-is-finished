@@ -1,0 +1,80 @@
+{
+  "ui": {
+    "buttons": {
+      "addToCart": "Add To Cart",
+      "viewProduct": "View Details",
+      "remove": "Remove",
+      "showFilters": "Show Filters",
+      "hideFilters": "Hide Filters",
+      "newReleases": "New Releases",
+      "listView": "List View",
+      "gridView": "Grid View"
+    },
+    "labels": {
+      "inCart": "in cart",
+      "new": "New",
+      "released": "Released:",
+      "price": "Price",
+      "color": "Color",
+      "category": "Category",
+      "priceRange": "Price Range",
+      "sortBy": "Sort By"
+    },
+    "placeholders": {
+      "productName": "Product Name",
+      "productDescription": "Product Description"
+    }
+  },
+  "filters": {
+    "categories": [
+      {
+        "title": "Category",
+        "options": [
+          { "id": "tshirts", "label": "T-Shirts" },
+          { "id": "hoodies", "label": "Hoodies" }
+        ]
+      },
+      {
+        "title": "Colour",
+        "options": [
+          { "id": "navy", "label": "Navy", "colour": "#001f3f" },
+          { "id": "white", "label": "White", "colour": "#ffffff" },
+          { "id": "charcoal", "label": "Charcoal", "colour": "#36454f" },
+          { "id": "black", "label": "Black", "colour": "#000000" },
+          { "id": "forest-green", "label": "Forest Green", "colour": "#228b22" },
+          { "id": "sky-blue", "label": "Sky Blue", "colour": "#87ceeb" },
+          { "id": "maroon", "label": "Maroon", "colour": "#800000" }
+        ]
+      },
+      {
+        "title": "Price Range",
+        "options": [
+          { "id": "under-30", "label": "Under R30" },
+          { "id": "30-50", "label": "R30 - R50" },
+          { "id": "over-50", "label": "Over R50" }
+        ]
+      }
+    ]
+  },
+  "sorting": {
+    "options": [
+      { "value": "latest", "label": "Sort by Latest" },
+      { "value": "name", "label": "Sort by Name A-Z" },
+      { "value": "price-low", "label": "Price: Low to High" },
+      { "value": "price-high", "label": "Price: High to Low" }
+    ]
+  },
+  "productTypes": {
+    "hoodie": "Hoodie",
+    "tshirt": "T-Shirt"
+  },
+  "colorMap": {
+    "white": "#ffffff",
+    "navy": "#001f3f",
+    "charcoal": "#36454f",
+    "black": "#000000",
+    "forest green": "#228b22",
+    "sky blue": "#87ceeb",
+    "maroon": "#800000"
+  }
+}

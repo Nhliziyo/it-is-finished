@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "Bitcount Grid Double";
+  src: url("../../public/fonts/BitcountGridDouble_Cursive-Regular.ttf");
+}
+@import "tailwindcss";
+
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  /* Coffee brown tones (main accent color) */
+  --color-primary-light: #f3ccf3;  /* Light lavender/soft magenta */
+--color-primary: #c150c1;       /* Medium magenta/purple */
+--color-primary-dark: #8B008B;  /* Dark magenta */
+
+  /* Light-themed neutrals */
+  --color-dark-light: #f5f5f5;    /* Almost white (for soft sections) */
+  --color-dark: #ffffff;          /* True white (base background) */
+  --color-dark-dark: #1a1a1a;     /* Only for text or strong contrast */
+
+  /* Hero gradient: Light coffee to soft white */
+  --background-image-hero-gradient: linear-gradient(to right, rgba(233,216,202,0.95), rgba(255,255,255,0.8));
+
+  --font-bitcount: "Bitcount Grid Double", "san-serif";
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@layer utilities {
+  .clip-top {
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+    overflow: hidden;
+  }
+
+  .clip-bottom {
+    clip-path: polygon(0 50%, 100% 50%, 100% 100%, 0 100%);
+    overflow: hidden;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera*/
+}
